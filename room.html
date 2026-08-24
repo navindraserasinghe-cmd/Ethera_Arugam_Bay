@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms | Ethera Arugam Bay</title>
+    <meta name="description" content="Discover our comfortable and spacious rooms at Ethera Arugam Bay.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Additional styles for the room details page */
+        .page-header {
+            padding: 150px 0 80px;
+            text-align: center;
+            background-color: var(--clr-bg-card);
+        }
+        .room-detail-section {
+            padding: 80px 0;
+            border-bottom: 1px solid var(--clr-sand);
+        }
+        .room-detail-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+        .room-detail-images img {
+            border-radius: var(--border-radius);
+            margin-bottom: 20px;
+        }
+        .room-features-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .room-features-list h4 {
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            color: var(--clr-text);
+            font-weight: 600;
+        }
+        .room-features-list ul {
+            margin-bottom: 30px;
+        }
+        .room-features-list li {
+            font-size: 0.95rem;
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+            color: var(--clr-text);
+        }
+        .room-features-list li::before {
+            content: "·";
+            position: absolute;
+            left: 0;
+            color: var(--clr-sand);
+            font-size: 1.8rem;
+            line-height: 0.8;
+        }
+        .room-meta {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 30px;
+            color: var(--clr-secondary);
+            font-weight: 500;
+        }
+        @media (max-width: 992px) {
+            .room-detail-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        @media (max-width: 600px) {
+            .room-features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.png" alt="Ethera Arugam Bay Logo" class="nav-logo"></a>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html#home">Home</a>
+                <a href="index.html#stay">Stay</a>
+                <a href="index.html#experience">Experience</a>
+                <a href="index.html#gallery">Gallery</a>
+                <a href="index.html#location">Location</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a href="https://www.booking.com/hotel/lk/ethera-arugam-bay.html" target="_blank" rel="noopener noreferrer" class="btn-primary desktop-book">BOOK YOUR STAY</a>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        
+        <!-- Mobile Nav Menu -->
+        <div class="mobile-nav" id="mobile-nav">
+            <a href="index.html#home" class="mobile-link">Home</a>
+            <a href="index.html#stay" class="mobile-link">Stay</a>
+            <a href="index.html#experience" class="mobile-link">Experience</a>
+            <a href="index.html#gallery" class="mobile-link">Gallery</a>
+            <a href="index.html#location" class="mobile-link">Location</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+            <a href="https://www.booking.com/hotel/lk/ethera-arugam-bay.html" target="_blank" rel="noopener noreferrer" class="btn-primary mobile-link">BOOK YOUR STAY</a>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <span class="label">ETHERA ARUGAM BAY</span>
+            <h1>Our Rooms</h1>
+            <p>Comfortable spaces designed for slow mornings and easy evenings.</p>
+        </div>
+    </div>
+
+    <!-- Balcony Room -->
+    <section id="room-balcony" class="room-detail-section">
+        <div class="container room-detail-grid">
+            <div class="room-detail-images">
+                <img src="images/695386910.jpg" alt="Double Room with Balcony">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <img src="images/865942550.jpg" alt="Room Interior">
+                    <img src="images/865942102.jpg" alt="Room Details">
+                </div>
+            </div>
+            <div class="room-detail-content">
+                <h2>Double Room with Balcony</h2>
+                <div class="room-meta">
+                    <span>📐 33 m²</span>
+                    <span>🛏️ 1 Full Bed</span>
+                </div>
+                <p>The spacious double room offers air conditioning, an electric kettle, a balcony with garden and pool views, as well as a private bathroom boasting a shower. The unit has 1 bed.</p>
+                
+                <div class="room-features-grid">
+                    <div class="room-features-list">
+                        <h4>In your private bathroom:</h4>
+                        <ul>
+                            <li>Free toiletries</li>
+                            <li>Bidet & Toilet</li>
+                            <li>Bath or shower</li>
+                            <li>Towels & Toilet paper</li>
+                        </ul>
+                        <h4>View:</h4>
+                        <ul>
+                            <li>Garden view</li>
+                            <li>Pool view</li>
+                            <li>Inner courtyard view</li>
+                        </ul>
+                    </div>
+                    <div class="room-features-list">
+                        <h4>Facilities:</h4>
+                        <ul>
+                            <li>Balcony</li>
+                            <li>Air conditioning</li>
+                            <li>Free WiFi</li>
+                            <li>Refrigerator & Electric kettle</li>
+                            <li>Desk & Outdoor furniture</li>
+                            <li>Mosquito net & Fan</li>
+                            <li>Clothes rack</li>
+                            <li>Socket near the bed</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <br>
+                <a href="https://www.booking.com/hotel/lk/ethera-arugam-bay.html" target="_blank" rel="noopener noreferrer" class="btn-primary">BOOK THIS ROOM</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patio Room -->
+    <section id="room-patio" class="room-detail-section">
+        <div class="container room-detail-grid">
+            <div class="room-detail-content">
+                <h2>Double Room with Patio</h2>
+                <div class="room-meta">
+                    <span>📐 33 m²</span>
+                    <span>🛏️ 1 Full Bed</span>
+                </div>
+                <p>The spacious double room offers air conditioning, an electric kettle, a patio with garden and pool views, as well as a private bathroom boasting a shower. The entire unit is located on the ground floor.</p>
+                
+                <div class="room-features-grid">
+                    <div class="room-features-list">
+                        <h4>In your private bathroom:</h4>
+                        <ul>
+                            <li>Free toiletries</li>
+                            <li>Bidet & Toilet</li>
+                            <li>Bath or shower</li>
+                            <li>Towels & Toilet paper</li>
+                        </ul>
+                        <h4>View:</h4>
+                        <ul>
+                            <li>Garden view</li>
+                            <li>Inner courtyard view</li>
+                        </ul>
+                    </div>
+                    <div class="room-features-list">
+                        <h4>Facilities:</h4>
+                        <ul>
+                            <li>Patio</li>
+                            <li>Entire unit on ground floor</li>
+                            <li>Air conditioning</li>
+                            <li>Free WiFi</li>
+                            <li>Refrigerator & Electric kettle</li>
+                            <li>Desk & Outdoor furniture</li>
+                            <li>Mosquito net & Fan</li>
+                            <li>Clothes rack</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <br>
+                <a href="https://www.booking.com/hotel/lk/ethera-arugam-bay.html" target="_blank" rel="noopener noreferrer" class="btn-primary">BOOK THIS ROOM</a>
+            </div>
+            <div class="room-detail-images">
+                <img src="images/693649447.jpg" alt="Double Room with Patio">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <img src="images/695948448.jpg" alt="Room Interior">
+                    <img src="images/894550512.jpg" alt="Room Details">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="Ethera Logo" class="footer-logo-img">
+                    <p>A peaceful boutique stay surrounded by tropical beauty, comfort and the relaxed spirit of Arugam Bay.</p>
+                </div>
+                
+                <div class="footer-nav">
+                    <h4>Explore</h4>
+                    <nav>
+                        <a href="index.html#home">Home</a>
+                        <a href="index.html#stay">Stay</a>
+                        <a href="index.html#experience">Experience</a>
+                        <a href="index.html#gallery">Gallery</a>
+                        <a href="index.html#location">Location</a>
+                    </nav>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>Manal Rd, 32500 Arugam Bay<br>Sri Lanka</p>
+                    <p>Phone: +94 71 360 1030</p>
+                </div>
+
+                <div class="footer-action">
+                    <a href="https://www.booking.com/hotel/lk/ethera-arugam-bay.html" target="_blank" rel="noopener noreferrer" class="btn-cta-small">BOOK YOUR STAY</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ethera Arugam Bay. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
