@@ -1,0 +1,1314 @@
+{
+  "backup_timestamp": "2026-08-25T10:08:53.906",
+  "system": "WITCO Colour Engine",
+  "data": {
+    "Companies": [
+      {
+        "createdAt": "2026-08-25T08:58:44.448",
+        "active": true,
+        "companyName": "ABC2",
+        "address": "Lot No, 16, Zone 1, BEPZ, Walgama, Malwana | Sri Lanka",
+        "department": "Production",
+        "contactNo": "112345675",
+        "doc_id": "9LfeXAct8w9fZDTj38xc"
+      },
+      {
+        "department": "Production",
+        "contactNo": "112345673",
+        "address": "Lot No, 15, Zone 1, BEPZ, Walgama, Malwana | Sri Lanka",
+        "active": true,
+        "companyName": "Abc1",
+        "createdAt": "2026-08-25T08:58:44.448",
+        "doc_id": "EV7hOdhiv1IveseT6HhU"
+      },
+      {
+        "createdAt": "2026-08-25T08:58:44.448",
+        "address": "Lot No, 14, Zone 1, BEPZ, Walgama, Malwana | Sri Lanka",
+        "department": "Production",
+        "companyName": "Silueta (Pvt) Ltd.",
+        "contactNo": "112345678",
+        "active": true,
+        "doc_id": "LZy0euP3bvPCvRAiwTN3"
+      }
+    ],
+    "brands": [
+      {
+        "companiesStatus": {
+          "gggggg": true,
+          "th": true
+        },
+        "companies": [
+          "th",
+          "gggggg"
+        ],
+        "active": true,
+        "doc_id": "ggg"
+      },
+      {
+        "companiesStatus": {
+          "gg": true
+        },
+        "companies": [
+          "gg"
+        ],
+        "active": true,
+        "doc_id": "test1"
+      },
+      {
+        "companiesStatus": {
+          "hh": true
+        },
+        "active": true,
+        "companies": [
+          "hh"
+        ],
+        "doc_id": "test2"
+      }
+    ],
+    "customer_brands": [
+      {
+        "active": true,
+        "name": "New 1",
+        "companyIds": [
+          "LZy0euP3bvPCvRAiwTN3",
+          "9LfeXAct8w9fZDTj38xc"
+        ],
+        "doc_id": "CUST-BRAND-1787629043976"
+      },
+      {
+        "companyIds": [
+          "9LfeXAct8w9fZDTj38xc"
+        ],
+        "name": "rt",
+        "active": true,
+        "doc_id": "CUST-BRAND-1787629049047"
+      }
+    ],
+    "customers": [
+      {
+        "registeredDate": "2026-08-25T08:58:55.387",
+        "companyId": "LZy0euP3bvPCvRAiwTN3",
+        "id": "CUST-1787628535284",
+        "formulaHistory": [],
+        "phone": "772436768",
+        "name": "Ravindu Jayasundara",
+        "address": "Lot No, 14, Zone 1, BEPZ, Walgama, Malwana | Sri Lanka",
+        "otherDetails": "Designation: Manager, WhatsApp: 772436768, Email: ravindu@example.com",
+        "doc_id": "CUST-1787628535284"
+      },
+      {
+        "companyId": "9LfeXAct8w9fZDTj38xc",
+        "registeredDate": "2026-08-25T08:58:55.387",
+        "address": "Lot No, 16, Zone 1, BEPZ, Walgama, Malwana | Sri Lanka",
+        "phone": "772436748",
+        "id": "CUST-1787628535286",
+        "name": "Darshana Sandharuwan",
+        "otherDetails": "Designation: Manager, WhatsApp: 772436748, Email: darshana@witcolk.com",
+        "formulaHistory": [],
+        "doc_id": "CUST-1787628535286"
+      },
+      {
+        "otherDetails": "Designation: Manager, WhatsApp: 772436468, Email: chamindu@witcolk.com",
+        "id": "CUST-1787628535287",
+        "formulaHistory": [],
+        "phone": "772436468",
+        "name": "Chamindu Elvitigala",
+        "companyId": "EV7hOdhiv1IveseT6HhU",
+        "address": "Lot No, 15, Zone 1, BEPZ, Walgama, Malwana | Sri Lanka",
+        "registeredDate": "2026-08-25T08:58:55.387",
+        "doc_id": "CUST-1787628535287"
+      }
+    ],
+    "formulas": [
+      {
+        "totalLKR": 38644.01,
+        "weightKg": 1,
+        "customerBrand": "LULULEMON",
+        "companyId": "LZy0euP3bvPCvRAiwTN3",
+        "directory": "1",
+        "name": "Ocean Blue 271.1001",
+        "colorMatcherName": "Tharaka",
+        "colorMatchedDate": "2/18/2026",
+        "exchangeRate": 300,
+        "id": "271.1001",
+        "supplierBrand": "Holland Colours",
+        "formulaShortName": "Ocean Blue",
+        "companyName": "Silueta (Pvt) Ltd.",
+        "notes": "Sample notes here",
+        "approvalStatus": "APPROVED",
+        "createdDate": "2026-08-25T09:38:04.160",
+        "serviceCharge": 6000,
+        "pigmentPresentation": "2",
+        "ingredients": [
+          {
+            "grams": 87.28,
+            "percentage": 87.28,
+            "materialId": "281.1159",
+            "pricePerKg": 34136
+          },
+          {
+            "materialId": "281.9747",
+            "pricePerKg": 25000,
+            "grams": 12.72,
+            "percentage": 12.72
+          }
+        ],
+        "lightSource": "TL84",
+        "materialCost": 3297.3900799999997,
+        "customerName": "Sample Client",
+        "totalUSD": 128.81,
+        "pantoneCode": "TCX 1182-32",
+        "customerId": "",
+        "subProduct": "Holcosil LSR",
+        "doc_id": "271.1001"
+      },
+      {
+        "serviceCharge": 6000,
+        "totalUSD": 0,
+        "formulaShortName": "White",
+        "pigmentPresentation": "5",
+        "supplierBrand": "Holland Colours",
+        "approvalStatus": "APPROVED",
+        "notes": "",
+        "directory": "",
+        "companyId": "LZy0euP3bvPCvRAiwTN3",
+        "name": "White 271.1002",
+        "exchangeRate": 330,
+        "createdDate": "2026-08-25T09:38:04.173",
+        "id": "271.1002",
+        "customerBrand": "LULULEMON",
+        "companyName": "Silueta (Pvt) Ltd.",
+        "pantoneCode": "TCX 1182-32",
+        "materialCost": 0,
+        "weightKg": 3,
+        "totalLKR": 6000,
+        "customerName": "Ravindu Jayasundara",
+        "customerId": "CUST-1787628535284",
+        "subProduct": "Holcosil LSR",
+        "colorMatchedDate": "8/2/2026",
+        "lightSource": "",
+        "ingredients": [
+          {
+            "pricePerKg": 0,
+            "materialId": "281.10.20033",
+            "percentage": 74.07,
+            "grams": 0
+          },
+          {
+            "percentage": 18.52,
+            "grams": 0,
+            "materialId": "281.9747",
+            "pricePerKg": 0
+          },
+          {
+            "grams": 0,
+            "percentage": 7.41,
+            "pricePerKg": 0,
+            "materialId": "281.6859"
+          }
+        ],
+        "colorMatcherName": "Tharaka",
+        "doc_id": "271.1002"
+      },
+      {
+        "customerId": "CUST-1787628535284",
+        "subProduct": "Holcosil LSR",
+        "supplierBrand": "Holland Colours",
+        "name": "White 271.1003",
+        "serviceCharge": 6000,
+        "exchangeRate": 330,
+        "formulaShortName": "White",
+        "id": "271.1003",
+        "weightKg": 3,
+        "totalLKR": 6000,
+        "notes": "",
+        "totalUSD": 0,
+        "companyName": "Silueta (Pvt) Ltd.",
+        "customerBrand": "LULULEMON",
+        "colorMatchedDate": "8/3/2026",
+        "createdDate": "2026-08-25T09:38:04.174",
+        "colorMatcherName": "Tharaka",
+        "pigmentPresentation": "6",
+        "lightSource": "",
+        "ingredients": [
+          {
+            "grams": 0,
+            "percentage": 74.07,
+            "pricePerKg": 0,
+            "materialId": "281.10.20033"
+          },
+          {
+            "materialId": "281.9747",
+            "pricePerKg": 0,
+            "percentage": 18.52,
+            "grams": 0
+          },
+          {
+            "pricePerKg": 0,
+            "materialId": "281.6859",
+            "grams": 0,
+            "percentage": 7.42
+          }
+        ],
+        "customerName": "Ravindu Jayasundara",
+        "approvalStatus": "REMATCHED",
+        "directory": "",
+        "companyId": "LZy0euP3bvPCvRAiwTN3",
+        "materialCost": 0,
+        "pantoneCode": "TCX 1182-33",
+        "doc_id": "271.1003"
+      },
+      {
+        "colorMatchedDate": "8/4/2026",
+        "companyName": "Silueta (Pvt) Ltd.",
+        "colorMatcherName": "Tharaka",
+        "approvalStatus": "REJECT",
+        "createdDate": "2026-08-25T09:38:04.174",
+        "exchangeRate": 330,
+        "notes": "",
+        "totalLKR": 6000,
+        "weightKg": 3,
+        "supplierBrand": "Holland Colours",
+        "lightSource": "",
+        "ingredients": [
+          {
+            "percentage": 74.07,
+            "pricePerKg": 0,
+            "materialId": "281.10.20033",
+            "grams": 0
+          },
+          {
+            "materialId": "281.9747",
+            "pricePerKg": 0,
+            "percentage": 18.52,
+            "grams": 0
+          },
+          {
+            "percentage": 7.43,
+            "grams": 0,
+            "materialId": "281.6859",
+            "pricePerKg": 0
+          }
+        ],
+        "companyId": "LZy0euP3bvPCvRAiwTN3",
+        "directory": "",
+        "serviceCharge": 6000,
+        "name": "White 271.1004",
+        "pantoneCode": "TCX 1182-34",
+        "totalUSD": 0,
+        "customerName": "Ravindu Jayasundara",
+        "materialCost": 0,
+        "customerId": "CUST-1787628535284",
+        "subProduct": "Holcosil LSR",
+        "pigmentPresentation": "7",
+        "id": "271.1003 A",
+        "customerBrand": "LULULEMON",
+        "formulaShortName": "White",
+        "doc_id": "271.1003 A"
+      },
+      {
+        "approvalStatus": "APPROVED",
+        "companyId": "LZy0euP3bvPCvRAiwTN3",
+        "name": "White 271.1005",
+        "supplierBrand": "Holland Colours",
+        "directory": "",
+        "pigmentPresentation": "8",
+        "createdDate": "2026-08-25T09:38:04.175",
+        "companyName": "Silueta (Pvt) Ltd.",
+        "customerName": "Ravindu Jayasundara",
+        "colorMatchedDate": "8/5/2026",
+        "serviceCharge": 6000,
+        "materialCost": 0,
+        "colorMatcherName": "Tharaka",
+        "totalUSD": 0,
+        "customerId": "CUST-1787628535284",
+        "subProduct": "Holcosil LSR",
+        "pantoneCode": "TCX 1182-35",
+        "ingredients": [
+          {
+            "grams": 0,
+            "percentage": 74.07,
+            "pricePerKg": 0,
+            "materialId": "281.10.20033"
+          },
+          {
+            "grams": 0,
+            "materialId": "281.9747",
+            "pricePerKg": 0,
+            "percentage": 18.52
+          },
+          {
+            "materialId": "281.6859",
+            "pricePerKg": 0,
+            "percentage": 7.44,
+            "grams": 0
+          }
+        ],
+        "lightSource": "",
+        "weightKg": 3,
+        "totalLKR": 6000,
+        "exchangeRate": 330,
+        "customerBrand": "LULULEMON",
+        "id": "271.1003 B",
+        "formulaShortName": "White",
+        "notes": "",
+        "doc_id": "271.1003 B"
+      },
+      {
+        "ingredients": [
+          {
+            "percentage": 33.33333333333333,
+            "grams": 33,
+            "pricePerKg": 0,
+            "materialId": "281.10.20033"
+          },
+          {
+            "percentage": 33.33333333333333,
+            "pricePerKg": 0,
+            "materialId": "281.9747",
+            "grams": 33
+          },
+          {
+            "percentage": 33.33333333333333,
+            "materialId": "281.6859",
+            "pricePerKg": 0,
+            "grams": 33
+          }
+        ],
+        "lightSource": "",
+        "materialCost": 0,
+        "customerName": "Ravindu Jayasundara",
+        "totalUSD": 18.24484583105273,
+        "pantoneCode": "TCX 1182-33",
+        "approvalStatus": "APPROVED",
+        "customerBrand": "LULULEMON",
+        "companyName": "Silueta (Pvt) Ltd.",
+        "createdDate": "2026-08-25T09:39:15.712",
+        "colorMatcherName": "Tharaka",
+        "name": "Holcosil LSR White 271.1003 C",
+        "customerId": "CUST-1787628535284",
+        "subProduct": "Holcosil LSR",
+        "colorMatchedDate": "8/3/2026",
+        "id": "271.1003 C",
+        "formulaShortName": "White",
+        "exchangeRate": 328.86,
+        "totalLKR": 6000,
+        "weightKg": 1,
+        "supplierBrand": "Holland Colours",
+        "companyId": "LZy0euP3bvPCvRAiwTN3",
+        "directory": "",
+        "notes": "",
+        "serviceCharge": 6000,
+        "pigmentPresentation": "6",
+        "doc_id": "271.1003 C"
+      },
+      {
+        "exchangeRate": 300,
+        "serviceCharge": 6000,
+        "notes": "Sample notes here",
+        "supplierBrand": "Holland Colours",
+        "colorMatcherName": "Tharaka",
+        "colorMatchedDate": "2/18/2026",
+        "weightKg": 1,
+        "totalLKR": 38644.01,
+        "id": "271.1004",
+        "directory": "1",
+        "approvalStatus": "REJECT",
+        "companyId": "LZy0euP3bvPCvRAiwTN3",
+        "name": "Ocean Blue 271.1001",
+        "createdDate": "2026-08-25T09:38:04.176",
+        "pigmentPresentation": "2",
+        "materialCost": 3297.3900799999997,
+        "subProduct": "Holcosil LSR",
+        "customerId": "",
+        "customerName": "Sample Client",
+        "totalUSD": 128.81,
+        "formulaShortName": "Ocean Blue",
+        "customerBrand": "LULULEMON",
+        "companyName": "Silueta (Pvt) Ltd.",
+        "pantoneCode": "TCX 1182-32",
+        "ingredients": [
+          {
+            "percentage": 87.28,
+            "grams": 87.28,
+            "materialId": "281.1159",
+            "pricePerKg": 34136
+          },
+          {
+            "pricePerKg": 25000,
+            "materialId": "281.9747",
+            "percentage": 12.72,
+            "grams": 12.72
+          }
+        ],
+        "lightSource": "TL84",
+        "doc_id": "271.1004"
+      },
+      {
+        "serviceCharge": 6000,
+        "totalUSD": 0,
+        "formulaShortName": "Orange",
+        "pigmentPresentation": "1",
+        "supplierBrand": "Holland Colours",
+        "approvalStatus": "APPROVED",
+        "notes": "",
+        "directory": "",
+        "companyId": "9LfeXAct8w9fZDTj38xc",
+        "name": "Orange 271.1002",
+        "exchangeRate": 400,
+        "createdDate": "2026-08-25T09:38:04.178",
+        "id": "271.1004A",
+        "customerBrand": "LULULEMON",
+        "companyName": "ABC2",
+        "materialCost": 0,
+        "pantoneCode": "TCX 1182-33",
+        "customerName": "Darshana Sandharuwan",
+        "totalLKR": 6000,
+        "weightKg": 1,
+        "customerId": "CUST-1787628535286",
+        "subProduct": "Holcosil LSR",
+        "colorMatchedDate": "5/18/2026",
+        "lightSource": "TL85",
+        "ingredients": [
+          {
+            "grams": 0,
+            "percentage": 74.07,
+            "materialId": "281.10.20033",
+            "pricePerKg": 0
+          },
+          {
+            "percentage": 7.41,
+            "materialId": "281.6859",
+            "pricePerKg": 0,
+            "grams": 0
+          },
+          {
+            "percentage": 7.39,
+            "pricePerKg": 0,
+            "materialId": "281.6859",
+            "grams": 0
+          }
+        ],
+        "colorMatcherName": "Tharaka",
+        "doc_id": "271.1004A"
+      },
+      {
+        "pigmentPresentation": "1",
+        "pantoneCode": "TCX 1182-33",
+        "ingredients": [
+          {
+            "pricePerKg": 0,
+            "materialId": "281.10.20033",
+            "grams": 0,
+            "percentage": 74.07
+          },
+          {
+            "pricePerKg": 0,
+            "materialId": "281.6859",
+            "percentage": 7.41,
+            "grams": 0
+          },
+          {
+            "materialId": "281.6859",
+            "pricePerKg": 0,
+            "percentage": 7.39,
+            "grams": 0
+          }
+        ],
+        "lightSource": "TL85",
+        "createdDate": "2026-08-25T09:38:04.169",
+        "colorMatcherName": "Tharaka",
+        "notes": "",
+        "supplierBrand": "Holland Colours",
+        "colorMatchedDate": "5/18/2026",
+        "totalUSD": 0,
+        "subProduct": "Holcosil LSR",
+        "customerId": "CUST-1787628535286",
+        "name": "Orange 271.1002",
+        "companyName": "ABC2",
+        "serviceCharge": 6000,
+        "materialCost": 0,
+        "approvalStatus": "APPROVED",
+        "customerName": "Darshana Sandharuwan",
+        "weightKg": 1,
+        "totalLKR": 6000,
+        "id": "271.1005",
+        "formulaShortName": "Orange",
+        "customerBrand": "LULULEMON",
+        "exchangeRate": 400,
+        "directory": "",
+        "companyId": "9LfeXAct8w9fZDTj38xc",
+        "doc_id": "271.1005"
+      }
+    ],
+    "materials": [
+      {
+        "id": "271.2001",
+        "companyName": "gggggg",
+        "isActive": true,
+        "brand": "ggg",
+        "name": "green",
+        "batches": [
+          {
+            "pricePerKg": 300,
+            "batchNumber": "BATCH-1787630137038",
+            "qty": 400000,
+            "receivedDate": "2026-08-25T09:25:37.038",
+            "importNumber": "IMP-1787630137038"
+          }
+        ],
+        "hexCode": "#",
+        "doc_id": "271.2001"
+      },
+      {
+        "id": "271.87",
+        "brand": "test2",
+        "hexCode": "#",
+        "name": "tttt",
+        "isActive": true,
+        "companyName": "hh",
+        "batches": [
+          {
+            "batchNumber": "BATCH-1787630144429",
+            "pricePerKg": 130,
+            "qty": 560000,
+            "importNumber": "IMP-1787630144429",
+            "receivedDate": "2026-08-25T09:25:44.429"
+          }
+        ],
+        "doc_id": "271.87"
+      }
+    ],
+    "quotations": [
+      {
+        "formulaId": "271.1001",
+        "formulaName": "Ocean Blue 271.1001",
+        "date": "2026-08-25T09:38:04.160",
+        "companyName": "Silueta (Pvt) Ltd.",
+        "customerId": "",
+        "totalUSD": 128.81,
+        "totalPrice": 38644.01,
+        "id": "271.1001",
+        "ingredients": [
+          {
+            "grams": 87.28,
+            "materialId": "281.1159",
+            "pricePerKg": 34136,
+            "percentage": 87.28
+          },
+          {
+            "percentage": 12.72,
+            "pricePerKg": 25000,
+            "materialId": "281.9747",
+            "grams": 12.72
+          }
+        ],
+        "totalPricePerKg": 0,
+        "customerName": "Sample Client",
+        "materialCostPerKg": 0,
+        "priceAuditTrail": [],
+        "wastageUsed": 0,
+        "totalLKR": 38644.01,
+        "serviceChargePerKg": 0,
+        "brandName": "Holland Colours",
+        "status": "APPROVED",
+        "doc_id": "271.1001"
+      },
+      {
+        "wastageUsed": 0,
+        "serviceChargePerKg": 0,
+        "totalLKR": 6000,
+        "totalPricePerKg": 0,
+        "customerName": "Ravindu Jayasundara",
+        "priceAuditTrail": [],
+        "ingredients": [
+          {
+            "pricePerKg": 0,
+            "materialId": "281.10.20033",
+            "percentage": 74.07,
+            "grams": 0
+          },
+          {
+            "percentage": 18.52,
+            "grams": 0,
+            "pricePerKg": 0,
+            "materialId": "281.9747"
+          },
+          {
+            "pricePerKg": 0,
+            "materialId": "281.6859",
+            "percentage": 7.41,
+            "grams": 0
+          }
+        ],
+        "date": "2026-08-25T09:38:04.173",
+        "brandName": "Holland Colours",
+        "totalPrice": 6000,
+        "customerId": "CUST-1787628535284",
+        "totalUSD": 0,
+        "formulaId": "271.1002",
+        "materialCostPerKg": 0,
+        "status": "APPROVED",
+        "formulaName": "White 271.1002",
+        "id": "271.1002",
+        "companyName": "Silueta (Pvt) Ltd.",
+        "doc_id": "271.1002"
+      },
+      {
+        "status": "REMATCHED",
+        "wastageUsed": 0,
+        "id": "271.1003",
+        "customerName": "Ravindu Jayasundara",
+        "brandName": "Holland Colours",
+        "totalUSD": 0,
+        "ingredients": [
+          {
+            "pricePerKg": 0,
+            "materialId": "281.10.20033",
+            "percentage": 74.07,
+            "grams": 0
+          },
+          {
+            "materialId": "281.9747",
+            "pricePerKg": 0,
+            "percentage": 18.52,
+            "grams": 0
+          },
+          {
+            "grams": 0,
+            "pricePerKg": 0,
+            "materialId": "281.6859",
+            "percentage": 7.42
+          }
+        ],
+        "serviceChargePerKg": 0,
+        "formulaId": "271.1003",
+        "customerId": "CUST-1787628535284",
+        "totalPrice": 6000,
+        "materialCostPerKg": 0,
+        "date": "2026-08-25T09:38:04.174",
+        "companyName": "Silueta (Pvt) Ltd.",
+        "formulaName": "White 271.1003",
+        "totalPricePerKg": 0,
+        "totalLKR": 6000,
+        "priceAuditTrail": [],
+        "doc_id": "271.1003"
+      },
+      {
+        "materialCostPerKg": 0,
+        "ingredients": [
+          {
+            "pricePerKg": 0,
+            "materialId": "281.10.20033",
+            "grams": 0,
+            "percentage": 74.07
+          },
+          {
+            "materialId": "281.9747",
+            "pricePerKg": 0,
+            "grams": 0,
+            "percentage": 18.52
+          },
+          {
+            "percentage": 7.43,
+            "grams": 0,
+            "materialId": "281.6859",
+            "pricePerKg": 0
+          }
+        ],
+        "wastageUsed": 0,
+        "formulaId": "271.1003 A",
+        "status": "REJECT",
+        "customerId": "CUST-1787628535284",
+        "serviceChargePerKg": 0,
+        "totalPrice": 6000,
+        "totalLKR": 6000,
+        "companyName": "Silueta (Pvt) Ltd.",
+        "id": "271.1003 A",
+        "formulaName": "White 271.1004",
+        "brandName": "Holland Colours",
+        "totalUSD": 0,
+        "date": "2026-08-25T09:38:04.174",
+        "totalPricePerKg": 0,
+        "customerName": "Ravindu Jayasundara",
+        "priceAuditTrail": [],
+        "doc_id": "271.1003 A"
+      },
+      {
+        "totalUSD": 0,
+        "wastageUsed": 0,
+        "totalPrice": 6000,
+        "customerId": "CUST-1787628535284",
+        "id": "271.1003 B",
+        "ingredients": [
+          {
+            "percentage": 74.07,
+            "pricePerKg": 0,
+            "materialId": "281.10.20033",
+            "grams": 0
+          },
+          {
+            "percentage": 18.52,
+            "grams": 0,
+            "materialId": "281.9747",
+            "pricePerKg": 0
+          },
+          {
+            "pricePerKg": 0,
+            "materialId": "281.6859",
+            "percentage": 7.44,
+            "grams": 0
+          }
+        ],
+        "brandName": "Holland Colours",
+        "customerName": "Ravindu Jayasundara",
+        "materialCostPerKg": 0,
+        "formulaId": "271.1003 B",
+        "totalLKR": 6000,
+        "status": "APPROVED",
+        "totalPricePerKg": 0,
+        "companyName": "Silueta (Pvt) Ltd.",
+        "priceAuditTrail": [],
+        "formulaName": "White 271.1005",
+        "serviceChargePerKg": 0,
+        "date": "2026-08-25T09:38:04.175",
+        "doc_id": "271.1003 B"
+      },
+      {
+        "ingredients": [
+          {
+            "grams": 87.28,
+            "pricePerKg": 34136,
+            "materialId": "281.1159",
+            "percentage": 87.28
+          },
+          {
+            "percentage": 12.72,
+            "pricePerKg": 25000,
+            "materialId": "281.9747",
+            "grams": 12.72
+          }
+        ],
+        "date": "2026-08-25T09:38:04.176",
+        "serviceChargePerKg": 0,
+        "formulaId": "271.1004",
+        "id": "271.1004",
+        "customerId": "",
+        "totalPrice": 38644.01,
+        "totalLKR": 38644.01,
+        "wastageUsed": 0,
+        "materialCostPerKg": 0,
+        "priceAuditTrail": [],
+        "customerName": "Sample Client",
+        "companyName": "Silueta (Pvt) Ltd.",
+        "totalPricePerKg": 0,
+        "formulaName": "Ocean Blue 271.1001",
+        "status": "REJECT",
+        "totalUSD": 128.81,
+        "brandName": "Holland Colours",
+        "doc_id": "271.1004"
+      },
+      {
+        "status": "APPROVED",
+        "totalLKR": 6000,
+        "formulaId": "271.1004A",
+        "serviceChargePerKg": 0,
+        "formulaName": "Orange 271.1002",
+        "companyName": "ABC2",
+        "customerId": "CUST-1787628535286",
+        "totalUSD": 0,
+        "totalPrice": 6000,
+        "id": "271.1004A",
+        "wastageUsed": 0,
+        "date": "2026-08-25T09:38:04.178",
+        "customerName": "Darshana Sandharuwan",
+        "brandName": "Holland Colours",
+        "ingredients": [
+          {
+            "percentage": 74.07,
+            "pricePerKg": 0,
+            "materialId": "281.10.20033",
+            "grams": 0
+          },
+          {
+            "pricePerKg": 0,
+            "materialId": "281.6859",
+            "percentage": 7.41,
+            "grams": 0
+          },
+          {
+            "percentage": 7.39,
+            "grams": 0,
+            "materialId": "281.6859",
+            "pricePerKg": 0
+          }
+        ],
+        "totalPricePerKg": 0,
+        "materialCostPerKg": 0,
+        "priceAuditTrail": [],
+        "doc_id": "271.1004A"
+      },
+      {
+        "customerName": "Darshana Sandharuwan",
+        "materialCostPerKg": 0,
+        "ingredients": [
+          {
+            "percentage": 74.07,
+            "grams": 0,
+            "materialId": "281.10.20033",
+            "pricePerKg": 0
+          },
+          {
+            "percentage": 7.41,
+            "pricePerKg": 0,
+            "materialId": "281.6859",
+            "grams": 0
+          },
+          {
+            "percentage": 7.39,
+            "grams": 0,
+            "materialId": "281.6859",
+            "pricePerKg": 0
+          }
+        ],
+        "serviceChargePerKg": 0,
+        "wastageUsed": 0,
+        "totalPricePerKg": 0,
+        "formulaId": "271.1005",
+        "id": "271.1005",
+        "totalLKR": 6000,
+        "priceAuditTrail": [],
+        "formulaName": "Orange 271.1002",
+        "brandName": "Holland Colours",
+        "companyName": "ABC2",
+        "totalPrice": 6000,
+        "customerId": "CUST-1787628535286",
+        "date": "2026-08-25T09:38:04.169",
+        "totalUSD": 0,
+        "status": "APPROVED",
+        "doc_id": "271.1005"
+      }
+    ],
+    "roles": [
+      {
+        "name": "Admin",
+        "permissions": {
+          "cust_new_brand": true,
+          "page_clients": true,
+          "page_lab": true,
+          "dash_reject_order": true,
+          "page_settings": true,
+          "page_inventory": true,
+          "sales_delete": true,
+          "hist_approve": true,
+          "page_history": true,
+          "dash_order_now": true,
+          "page_sales": true,
+          "access_admin_panel": true,
+          "lab_reorder": true,
+          "hist_edit": true,
+          "cust_new_company": true,
+          "set_security": true,
+          "dash_edit_order": true,
+          "cust_comp_approved_cols": true,
+          "cust_comp_view_col": true,
+          "page_dashboard": true,
+          "set_mcr": true,
+          "inv_add_stock": true,
+          "hist_archive": true,
+          "cust_edit_profile": true,
+          "set_branch": true,
+          "hist_reject": true,
+          "lab_new_recipe": true,
+          "sales_release": true,
+          "cust_comp_edit": true,
+          "dash_approve_order": true,
+          "sales_new_order": true,
+          "page_reports": true,
+          "cust_new_customer": true,
+          "hist_order_now": true,
+          "dash_new_recipe": true,
+          "set_pricing": true,
+          "hist_rematch": true
+        },
+        "doc_id": "u_admin"
+      }
+    ],
+    "sales_orders": [],
+    "users": [
+      {
+        "username": "chandikaga1",
+        "password": "e08b76784a09ff9e0b925a6192a7663ec91da6e55991ad16794af9021afa4fd2",
+        "status": "active",
+        "email": "it.Support@witcolk.com",
+        "acountType": "manage",
+        "name": "Chandika Bamndara",
+        "doc_id": "VRRTZmcJMgkkguMjiyAV"
+      },
+      {
+        "username": "superadmin",
+        "password": "186cf774c97b60a1c106ef718d10970a6a06e06bef89553d9ae65d938a886eae",
+        "acountType": "super_admin",
+        "doc_id": "l9lpTohGWiA6BCtJ3Ems"
+      },
+      {
+        "name": "Chandika Bandara",
+        "password": "f594fa9b125a96f0bd41a3bbfe0c45abf48db9143b541a7b361013987545cf2a",
+        "username": "Chandika",
+        "acountType": "u_admin",
+        "status": "active",
+        "email": "it.support@witcolk.com",
+        "doc_id": "oKN8pU1bKUTJH2Y4Omvj"
+      },
+      {
+        "name": "Navin",
+        "username": "admin",
+        "password": "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+        "status": "active",
+        "acountType": "main_admin",
+        "doc_id": "pCf0MfTuTJS0ad3TIE7y"
+      }
+    ],
+    "counters": [
+      {
+        "last_index": 0,
+        "doc_id": "badge_counter"
+      },
+      {
+        "last_index": 0,
+        "last_prefix": "JOB2627",
+        "doc_id": "job_card_counter"
+      },
+      {
+        "current_id": "271.999",
+        "doc_id": "production_counter"
+      }
+    ],
+    "system_logs": [
+      {
+        "details": "Registered new master colour: tttt (271.87)",
+        "type": "SUCCESS",
+        "action": "REGISTER_MASTER_COLOUR",
+        "user": "Chandika Bandara",
+        "timestamp": "2026-08-25T09:17:03.066",
+        "role": "u_admin",
+        "doc_id": "3Ehu6WAPWygGHmBMxv3T"
+      },
+      {
+        "details": "Registered new colour manufacturer: test1 with range: ",
+        "timestamp": "2026-08-25T09:13:22.731",
+        "role": "u_admin",
+        "action": "REGISTER_MANUFACTURER",
+        "user": "Chandika Bandara",
+        "type": "SUCCESS",
+        "doc_id": "4B5KCZkAvcAHUvUOCilw"
+      },
+      {
+        "type": "SUCCESS",
+        "action": "REGISTER_MANUFACTURER",
+        "user": "Chandika Bandara",
+        "timestamp": "2026-08-25T09:16:34.389",
+        "details": "Registered new colour manufacturer: ggg with range: th",
+        "role": "u_admin",
+        "doc_id": "5cyttISXmvFkgRzpBMqg"
+      },
+      {
+        "timestamp": "2026-08-21T12:24:09.988",
+        "role": "main_admin",
+        "user": "Navin",
+        "action": "CREATE_USER",
+        "type": "SUCCESS",
+        "details": "Created new user: Chandika Bandara (chandika3nz) as admin",
+        "doc_id": "98Dga8l0sBOqKP3MdgG5"
+      },
+      {
+        "details": "Created new security role: Admin",
+        "type": "SUCCESS",
+        "role": "main_admin",
+        "user": "Navin",
+        "timestamp": "2026-08-21T12:22:57.970",
+        "action": "CREATE_ROLE",
+        "doc_id": "98my5FoEtO0Tir8jS7gM"
+      },
+      {
+        "role": "u_admin",
+        "user": "Chandika Bandara",
+        "timestamp": "2026-08-25T09:39:16.686",
+        "type": "SUCCESS",
+        "details": "Created formula: Holcosil LSR White 271.1003 C (271.1003 C)",
+        "action": "CREATE_FORMULA",
+        "doc_id": "9Oki6YrOtoVc9L5a60ra"
+      },
+      {
+        "details": "Marked quotation as rematched: 271.1003",
+        "timestamp": "2026-08-25T09:39:17.349",
+        "action": "REMATCH_QUOTATION",
+        "type": "INFO",
+        "user": "Chandika Bandara",
+        "role": "u_admin",
+        "doc_id": "CE8hqbkaIBIGgolHtCyP"
+      },
+      {
+        "user": "Chandika Bandara",
+        "details": "Added sub-product range \"gg\" to manufacturer: test1",
+        "role": "u_admin",
+        "type": "SUCCESS",
+        "timestamp": "2026-08-25T09:15:34.126",
+        "action": "ADD_PRODUCT_RANGE",
+        "doc_id": "CMXvgIlX59TxlEOn5XDz"
+      },
+      {
+        "type": "SUCCESS",
+        "timestamp": "2026-08-25T09:15:41.797",
+        "action": "ADD_PRODUCT_RANGE",
+        "user": "Chandika Bandara",
+        "details": "Added sub-product range \"hh\" to manufacturer: test2",
+        "role": "u_admin",
+        "doc_id": "GHqsJlzNS35STYAE7Bma"
+      },
+      {
+        "user": "Chandika Bandara",
+        "role": "u_admin",
+        "action": "ADD_PRODUCT_RANGE",
+        "details": "Added sub-product range \"gg\" to manufacturer: test1",
+        "type": "SUCCESS",
+        "timestamp": "2026-08-25T09:15:34.182",
+        "doc_id": "JZ8GTflFVxcNlgGujXP8"
+      },
+      {
+        "timestamp": "2026-08-25T09:13:29.641",
+        "type": "SUCCESS",
+        "details": "Registered new colour manufacturer: test2 with range: ",
+        "role": "u_admin",
+        "user": "Chandika Bandara",
+        "action": "REGISTER_MANUFACTURER",
+        "doc_id": "LvscmDETt0lkYUSOzqup"
+      },
+      {
+        "type": "SUCCESS",
+        "action": "ADD_STOCK",
+        "timestamp": "2026-08-25T09:25:38.330",
+        "details": "Added 400kg to green (Batch: BATCH-1787630137038)",
+        "user": "Chandika Bandara",
+        "role": "u_admin",
+        "doc_id": "NRYjrRUcx3kRm7YIDmJk"
+      },
+      {
+        "user": "Chandika Bandara",
+        "role": "u_admin",
+        "details": "Registered new master colour: green (271.2001)",
+        "action": "REGISTER_MASTER_COLOUR",
+        "timestamp": "2026-08-25T09:13:57.426",
+        "type": "SUCCESS",
+        "doc_id": "Oebc0yk5u2xKbBegicI7"
+      },
+      {
+        "user": "Navin",
+        "role": "main_admin",
+        "details": "User authenticated successfully",
+        "action": "LOGIN",
+        "timestamp": "2026-08-21T08:41:38.463",
+        "type": "SUCCESS",
+        "doc_id": "R25ZA21zE06HBr3V577u"
+      },
+      {
+        "details": "User authenticated successfully",
+        "action": "LOGIN",
+        "timestamp": "2026-08-25T08:44:05.388",
+        "user": "Chandika Bandara",
+        "role": "u_admin",
+        "type": "SUCCESS",
+        "doc_id": "RE4N8P0vYcCwsUup1OGd"
+      },
+      {
+        "type": "SUCCESS",
+        "timestamp": "2026-08-25T08:59:06.779",
+        "role": "u_admin",
+        "user": "Chandika Bandara",
+        "details": "Successfully uploaded 4 records for FORMULAS",
+        "action": "BULK_UPLOAD",
+        "doc_id": "UxgiPYwoUHtlAg6bgxGD"
+      },
+      {
+        "action": "LOGIN",
+        "user": "Chandika Bandara",
+        "details": "User authenticated successfully",
+        "role": "u_admin",
+        "timestamp": "2026-08-24T08:42:58.954",
+        "type": "SUCCESS",
+        "doc_id": "VAzyZbCvKGgRYmhEHoX2"
+      },
+      {
+        "type": "WARNING",
+        "action": "DELETE_JOB_CARD",
+        "details": "Deleted Job Card: JOB262700008",
+        "user": "Navin",
+        "role": "main_admin",
+        "timestamp": "2026-08-12T12:22:37.237",
+        "doc_id": "VDCG7QQcQ5VfJy9TqqTk"
+      },
+      {
+        "role": "u_admin",
+        "user": "Chandika Bandara",
+        "details": "Successfully uploaded 9 records for FORMULAS",
+        "action": "BULK_UPLOAD",
+        "timestamp": "2026-08-25T09:38:07.062",
+        "type": "SUCCESS",
+        "doc_id": "cphxcQYIcLe8KGT6wM2h"
+      },
+      {
+        "details": "User authenticated successfully",
+        "type": "SUCCESS",
+        "action": "LOGIN",
+        "timestamp": "2026-08-21T12:22:32.388",
+        "user": "Navin",
+        "role": "main_admin",
+        "doc_id": "cv6bvWDTCjc3k27DexyG"
+      },
+      {
+        "action": "LOGIN",
+        "type": "SUCCESS",
+        "timestamp": "2026-08-12T12:22:09.803",
+        "details": "User authenticated successfully",
+        "user": "Navin",
+        "role": "main_admin",
+        "doc_id": "j2MX5TNvo3DjN94J1kMY"
+      },
+      {
+        "user": "Chandika Bandara",
+        "details": "Deactivated sub-product range \"th\" for manufacturer: ggg",
+        "timestamp": "2026-08-25T09:28:14.618",
+        "role": "u_admin",
+        "action": "DEACTIVATE_RANGE",
+        "type": "INFO",
+        "doc_id": "lC07YrHw2CJgNHOeHSqQ"
+      },
+      {
+        "type": "INFO",
+        "timestamp": "2026-08-25T09:28:14.692",
+        "details": "Activated sub-product range \"th\" for manufacturer: ggg",
+        "role": "u_admin",
+        "action": "ACTIVATE_RANGE",
+        "user": "Chandika Bandara",
+        "doc_id": "mXlcB2LH5gpvPhKgK5rM"
+      },
+      {
+        "details": "Deleted Job Card: JOB262700007",
+        "action": "DELETE_JOB_CARD",
+        "role": "main_admin",
+        "user": "Navin",
+        "type": "WARNING",
+        "timestamp": "2026-08-12T12:22:39.860",
+        "doc_id": "ooIFGbG4XZkJjKXJ6gaK"
+      },
+      {
+        "type": "SUCCESS",
+        "timestamp": "2026-08-25T09:33:28.600",
+        "role": "u_admin",
+        "user": "Chandika Bandara",
+        "details": "User authenticated successfully",
+        "action": "LOGIN",
+        "doc_id": "pLhLtBD1VhQ6bqJpmjT7"
+      },
+      {
+        "role": "u_admin",
+        "user": "Chandika Bandara",
+        "details": "User authenticated successfully",
+        "action": "LOGIN",
+        "type": "SUCCESS",
+        "timestamp": "2026-08-21T12:24:49.679",
+        "doc_id": "qydPIuMGHykic8adOcvu"
+      },
+      {
+        "type": "SUCCESS",
+        "action": "BULK_UPLOAD",
+        "details": "Successfully uploaded 3 records for COMPANIES",
+        "timestamp": "2026-08-25T08:58:46.479",
+        "user": "Chandika Bandara",
+        "role": "u_admin",
+        "doc_id": "rbXnKVp45NwcGDgldqne"
+      },
+      {
+        "type": "INFO",
+        "details": "Marked formula as rematched: White 271.1003 (271.1003)",
+        "timestamp": "2026-08-25T09:39:16.934",
+        "action": "REMATCH_FORMULA",
+        "role": "u_admin",
+        "user": "Chandika Bandara",
+        "doc_id": "rwS7vJmYhbKn2MgwmAYM"
+      },
+      {
+        "timestamp": "2026-08-20T16:37:39.223",
+        "type": "SUCCESS",
+        "details": "User authenticated successfully",
+        "user": "Navin",
+        "role": "main_admin",
+        "action": "LOGIN",
+        "doc_id": "scTHNdLOxOtmW1HVTvcD"
+      },
+      {
+        "user": "Chandika Bandara",
+        "role": "u_admin",
+        "action": "ADD_PRODUCT_RANGE",
+        "type": "SUCCESS",
+        "timestamp": "2026-08-25T09:28:23.268",
+        "details": "Added sub-product range \"gggggg\" to manufacturer: ggg",
+        "doc_id": "tfDEqwwZomXXbEiNEmLu"
+      },
+      {
+        "timestamp": "2026-08-21T12:22:06.949",
+        "user": "Navin",
+        "role": "main_admin",
+        "details": "Created new user: Chandika Bamndara (chandikaga1) as manage",
+        "action": "CREATE_USER",
+        "type": "SUCCESS",
+        "doc_id": "tlt7zj8g95pNtGVRCIhw"
+      },
+      {
+        "action": "APPROVE_FORMULA",
+        "details": "Approved formula: Holcosil LSR White 271.1003 C (271.1003 C)",
+        "role": "u_admin",
+        "timestamp": "2026-08-25T09:39:26.240",
+        "user": "Chandika Bandara",
+        "type": "SUCCESS",
+        "doc_id": "uROUfz2i5iH4pBx5ezo1"
+      },
+      {
+        "role": "u_admin",
+        "user": "Chandika Bandara",
+        "timestamp": "2026-08-25T09:25:44.770",
+        "details": "Added 560kg to tttt (Batch: BATCH-1787630144429)",
+        "type": "SUCCESS",
+        "action": "ADD_STOCK",
+        "doc_id": "uSCPxyPQcptqz8pgepYX"
+      },
+      {
+        "timestamp": "2026-08-25T09:07:29.355",
+        "type": "SUCCESS",
+        "action": "ADD_CUSTOMER_BRAND",
+        "user": "Chandika Bandara",
+        "details": "Registered new customer brand: rt",
+        "role": "u_admin",
+        "doc_id": "ulFyzkpjZU01xusyS1QG"
+      },
+      {
+        "details": "Registered new customer brand: New 1",
+        "type": "SUCCESS",
+        "timestamp": "2026-08-25T09:07:25.092",
+        "action": "ADD_CUSTOMER_BRAND",
+        "user": "Chandika Bandara",
+        "role": "u_admin",
+        "doc_id": "wgufU0R8F9SrAQOGTIqp"
+      },
+      {
+        "type": "SUCCESS",
+        "timestamp": "2026-08-25T08:58:57.233",
+        "details": "Successfully uploaded 3 records for CUSTOMERS",
+        "user": "Chandika Bandara",
+        "role": "u_admin",
+        "action": "BULK_UPLOAD",
+        "doc_id": "zfxHElqZ3sV4Fsc0r72N"
+      }
+    ]
+  }
+}

@@ -4,8 +4,15 @@ document.addEventListener('DOMContentLoaded', () => {
        Navbar Scroll Effect
        ========================================== */
     const navbar = document.getElementById('navbar');
+    const isHomePage = document.querySelector('.hero') !== null;
+    
+    if (!isHomePage && navbar) {
+        navbar.classList.add('scrolled');
+    }
     
     window.addEventListener('scroll', () => {
+        if (!isHomePage) return; // Keep scrolled active on subpages
+        
         if (window.scrollY > 50) {
             navbar.classList.add('scrolled');
         } else {
@@ -22,6 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     hamburger.addEventListener('click', () => {
         mobileNav.classList.toggle('active');
+        hamburger.classList.toggle('active');
         // Animate hamburger to X
         const spans = hamburger.querySelectorAll('span');
         if (mobileNav.classList.contains('active')) {
@@ -39,6 +47,7 @@ document.addEventListener('DOMContentLoaded', () => {
     mobileLinks.forEach(link => {
         link.addEventListener('click', () => {
             mobileNav.classList.remove('active');
+            hamburger.classList.remove('active');
             const spans = hamburger.querySelectorAll('span');
             spans[0].style.transform = 'none';
             spans[1].style.opacity = '1';

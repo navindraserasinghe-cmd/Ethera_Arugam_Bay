@@ -72,10 +72,16 @@ ul {
 .section-padding {
     padding: 100px 0;
 }
+.cta-padding {
+    padding: 60px 0;
+}
 
 @media (max-width: 768px) {
     .section-padding {
         padding: 60px 0;
+    }
+    .cta-padding {
+        padding: 40px 0;
     }
 }
 
@@ -269,6 +275,10 @@ p {
     transition: all 0.3s ease;
 }
 
+.hamburger.active span {
+    background-color: var(--clr-bg-card) !important;
+}
+
 .mobile-nav {
     position: fixed;
     top: 0;
@@ -299,6 +309,9 @@ p {
 @media (max-width: 992px) {
     .nav-links, .desktop-book { display: none; }
     .hamburger { display: flex; }
+    .navbar { padding: 15px 0; }
+    .navbar.scrolled { padding: 10px 0; }
+    .nav-logo { max-height: 50px; }
 }
 
 /* ==========================================================================
@@ -487,6 +500,54 @@ p {
     margin-bottom: 30px;
 }
 
+.loc-details {
+    list-style: none;
+    margin-bottom: 30px;
+    display: none; /* Hide the old list if it's still somewhere */
+}
+
+.loc-icon-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin: 30px 0;
+}
+.loc-icon-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+.loc-icon {
+    width: 24px;
+    height: 24px;
+    color: var(--clr-primary);
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+.loc-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.loc-text strong {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--clr-text);
+    line-height: 1.1;
+}
+.loc-text span {
+    font-size: 0.9rem;
+    color: var(--clr-secondary);
+}
+
+@media (max-width: 600px) {
+    .loc-icon-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
 .amenities {
     margin-bottom: 40px;
 }
@@ -631,34 +692,95 @@ p {
 /* ==========================================================================
    Gallery
    ========================================================================== */
-.masonry-grid {
-    column-count: 3;
-    column-gap: 20px;
+.story-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
 }
-
-.masonry-item {
-    break-inside: avoid;
-    margin-bottom: 20px;
+.story-block {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.story-text h3 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+.story-text p {
+    color: var(--clr-secondary);
+    max-width: 600px;
+}
+.story-grid {
+    display: flex;
+    gap: 15px;
+    height: 450px;
+}
+.story-feat {
+    flex: 2;
     border-radius: var(--border-radius);
     overflow: hidden;
+    min-height: 0;
+    min-width: 0;
 }
-
-.masonry-item img {
+.story-subs {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-height: 0;
+    min-width: 0;
+}
+.story-subs img {
+    flex: 1;
     width: 100%;
-    display: block;
+    height: 100%;
+    min-height: 0;
+    min-width: 0;
+    object-fit: cover;
+    border-radius: var(--border-radius);
     cursor: pointer;
     transition: opacity var(--transition-fast);
 }
-
-.masonry-item img:hover {
+.story-feat img {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    min-width: 0;
+    object-fit: cover;
+    cursor: pointer;
+    transition: opacity var(--transition-fast);
+}
+.story-subs img:hover, .story-feat img:hover {
     opacity: 0.9;
 }
+.story-grid-alt {
+    flex-direction: row-reverse;
+}
 
-@media (max-width: 900px) {
-    .masonry-grid { column-count: 2; }
+@media (max-width: 992px) {
+    .story-gallery { gap: 60px; }
+    .story-grid {
+        flex-direction: column;
+        height: auto;
+    }
+    .story-grid-alt {
+        flex-direction: column;
+    }
+    .story-feat {
+        height: 350px;
+        flex: none;
+    }
+    .story-subs {
+        flex-direction: row;
+        height: 200px;
+        flex: none;
+    }
 }
 @media (max-width: 600px) {
-    .masonry-grid { column-count: 1; }
+    .story-text h3 { font-size: 1.6rem; }
+    .story-text p { font-size: 0.95rem; }
+    .story-feat { height: 280px; }
+    .story-subs { height: 140px; }
 }
 
 /* Lightbox */
